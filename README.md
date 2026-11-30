@@ -1,18 +1,30 @@
-# ⚽ FPL (Fantasy Premier League) Analytics Dashboard
-
-## 📌 Project Overview
-An interactive dashboard designed to analyze Fantasy Premier League (FPL) player performance, pricing, and point distribution to support data-driven squad selection and transfer decisions.
-
-## 📊 Key Metrics & Features
-- **Player Performance:** Tracks total points, goals, assists, bonus points, and minutes played.
-- **Value & Pricing:** Analyzes points-per-million (PPM) and price changes to identify high-value budget picks.
-- **Interactive Filtering:** Filter dynamically by position (GK, DEF, MID, FWD), club, price range, and gameweek.
-- **Top Performers:** Highlights top-scoring players and form trends across the season.
-
-## 🛠️ Tools & Technologies
-- **Power BI** (Data Modeling, DAX Measures, Interactive Visuals)
-- **HTML, CSS & JavaScript** (Custom UI Styling & Interactive Presentation)
-- **Power Query  (Data Cleaning & Transformation)
+📌 Project Overview
+An interactive Power BI dashboard built to analyze Fantasy Premier League (FPL) player performance, pricing, and point distribution, helping managers make data-driven squad selections and transfer decisions.
+📊 Key Metrics & Features
+🏠 Home
+Animated Landing Page: Custom intro with a gameweek race and animated counters.
+📈 Overview
+KPI Cards: Total points, goals, assists, and clean sheets with sparkline trends.
+Points per Gameweek: Season trend with peak and average highlighted.
+Top 5 Players: Ranked by total points with photos, team, position, and price.
+In Form: Top performers over the last 5 gameweeks.
+Points Share by Position: GK, DEF, MID, and FWD split.
+🛡️ Teams
+Team Performance: Compare clubs by points, goals, assists, and clean sheets, with club badges.
+👤 Players
+Player Performance: Total points, goals, assists, bonus points, and minutes played.
+Value & Pricing: Points-per-million (PPM) and price changes to spot high-value picks.
+🎯 Position
+Position Analysis: Performance and point distribution by GK, DEF, MID, and FWD.
+⭐️ TOTW
+Team of the Week: Best performers of each gameweek on the pitch.
+🎛️ Global
+Interactive Filtering: Filter by position, club, price range, and gameweek, with a one-click Reset.
+Light / Dark Theme: Switch themes straight from the report.
+🛠️ Tools & Technologies
+Power BI (Data Modeling, DAX Measures, Interactive Visuals)
+HTML, CSS & JavaScript (Custom UI Styling & Interactive Presentation)
+Power Query (Data Cleaning & Transformation)
 
 ## 📷 Screenshots
 <img width="978" height="648" alt="DAX" src="https://github.com/user-attachments/assets/0937ffab-7498-4571-b6f9-f18956825a67" />
