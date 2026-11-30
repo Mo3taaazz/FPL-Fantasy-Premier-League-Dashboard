@@ -12,7 +12,7 @@ An interactive dashboard designed to analyze Fantasy Premier League (FPL) player
 ## 🛠️ Tools & Technologies
 - **Power BI** (Data Modeling, DAX Measures, Interactive Visuals)
 - **HTML, CSS & JavaScript** (Custom UI Styling & Interactive Presentation)
-- **Power Query / Excel** (Data Cleaning & Transformation)
+- **Power Query  (Data Cleaning & Transformation)
 
 ## 📷 Screenshots
 <img width="978" height="648" alt="DAX" src="https://github.com/user-attachments/assets/0937ffab-7498-4571-b6f9-f18956825a67" />
